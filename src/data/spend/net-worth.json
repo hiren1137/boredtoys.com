@@ -1,22 +1,22 @@
 {
   "spend-bill-gates-money": {
     "forbesUri": "bill-gates",
-    "netWorth": 119300000000,
-    "asOf": "2026-11-24"
+    "netWorth": 120400000000,
+    "asOf": "2026-12-01"
   },
   "spend-elon-musk-money": {
     "forbesUri": "elon-musk",
-    "netWorth": 855800000000,
-    "asOf": "2026-11-24"
+    "netWorth": 890400000000,
+    "asOf": "2026-12-01"
   },
   "spend-jeff-bezos-money": {
     "forbesUri": "jeff-bezos",
-    "netWorth": 374400000000,
-    "asOf": "2026-11-24"
+    "netWorth": 377400000000,
+    "asOf": "2026-12-01"
   },
   "spend-mark-zuckerberg-money": {
     "forbesUri": "mark-zuckerberg",
-    "netWorth": 205500000000,
-    "asOf": "2026-11-24"
+    "netWorth": 217600000000,
+    "asOf": "2026-12-01"
   }
 }
